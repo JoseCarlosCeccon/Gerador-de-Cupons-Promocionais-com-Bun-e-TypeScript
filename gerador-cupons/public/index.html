@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gerador de Cupons</title>
+
+  <style>
+    body {
+      font-family: system-ui;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #f8fafc;
+    }
+
+    h1 {
+      color: #0d4f3c;
+    }
+
+    .formulario {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 20px;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 4px solid #1a8870;
+    }
+
+    input, button {
+      font-size: 16px;
+      padding: 10px;
+    }
+
+    button {
+      background: #0d4f3c;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    button:hover {
+      background: #0b3f30;
+    }
+
+    .resultado {
+      margin-top: 20px;
+      padding: 12px;
+      background: #eef6f3;
+      border-left: 4px solid #1a8870;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+      background: white;
+    }
+
+    th, td {
+      padding: 8px;
+      border-bottom: 1px solid #ddd;
+      text-align: left;
+    }
+
+    th {
+      background: #0d4f3c;
+      color: white;
+    }
+
+    a {
+      color: #0d4f3c;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>■ Gerador de Cupons Promocionais</h1>
+
+  <div class="formulario">
+    <input
+      id="descricao"
+      type="text"
+      placeholder="Descrição do cupom. Ex.: Desconto em livros de programação"
+    >
+
+    <input
+      id="desconto"
+      type="number"
+      min="1"
+      max="90"
+      placeholder="Percentual de desconto. Ex.: 15"
+    >
+
+    <button id="btn">Gerar Cupom</button>
+  </div>
+
+  <div id="resultado"></div>
+
+  <h2>Cupons cadastrados</h2>
+
+  <table id="tabela">
+    <thead>
+      <tr>
+        <th>Código</th>
+        <th>Descrição</th>
+        <th>Desconto</th>
+        <th>Usos</th>
+      </tr>
+    </thead>
+
+    <tbody></tbody>
+  </table>
+
+  <script src="app.js"></script>
+</body>
+</html>
